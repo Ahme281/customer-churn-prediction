@@ -2,7 +2,9 @@
 
 ## Overview
 
-This repository contains a complete telecom customer churn prediction project. It includes exploratory data analysis, preprocessing, model development, and business-driven recommendations to help reduce customer attrition.
+This repository contains a complete telecom customer churn prediction project. It demonstrates how to analyze customer data, prepare it for modeling, and build a classification model to predict which customers are likely to leave the service.
+
+The goal is to provide a practical solution for telecom operators to understand churn drivers, identify high-risk customers, and support retention decisions with explainable machine learning.
 
 ## Project Highlights
 
